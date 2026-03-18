@@ -41,8 +41,8 @@ export default function HomePage() {
   };
 
   useEffect(() => {
-    // Default demo requirement: fetch without credentials.
-    loadProducts(false);
+    // Credential-based CORS demo by default.
+    loadProducts(true);
   }, []);
 
   return (
